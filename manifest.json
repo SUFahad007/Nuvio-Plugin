@@ -1,13 +1,13 @@
 {
   "name": "Dropbox Media",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Personal Dropbox library — streamed through Cloudflare with seek support",
   "author": "SUFahad007",
   "scrapers": [
     {
       "id": "db-server",
       "name": "DB-Server",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "filename": "db-server.js",
       "description": "Direct Dropbox links — fastest start, served through Cloudflare",
       "enabled": true,
@@ -20,7 +20,7 @@
     {
       "id": "cf-server",
       "name": "CF-Server",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "filename": "cf-server.js",
       "description": "Cloudflare proxy — stable URLs with seek support",
       "enabled": true,
